@@ -2,7 +2,7 @@ Welcome to the Nbt Crafting wiki!
 
 Nbt Crafting is a mod which finally introduces nbt-related recipes.
 
-For detailed information see [Recipe Output](Recipe Output) and [Recipe Ingredients](Recipe Ingredients).
+For detailed information see [[Recipe Output]] and [[Recipe Ingredients]].
 
 This is a quick example:
 

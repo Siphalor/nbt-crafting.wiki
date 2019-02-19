@@ -1,7 +1,3 @@
-Nbt Crafting is a mod which finally introduces nbt-related recipes.
-
-## Recipe Output
-
 Basically every recipe output has an additional `data` property:
 
 ```json
@@ -36,7 +32,3 @@ It may look like this:
 	]
 }
 ```
-
-## Recipe Ingredients
-
-See [here](Ingredients).

@@ -37,7 +37,7 @@ This would require a diamond sword with damage 2 but which seams to be unhappy ð
 
 ### Wildcards
 
-If you use an empty string (`""`) as a value this is a wildcard and will all possible values.
+If you use an empty string (`""`) as a value this is a wildcard and will match all possible values.
 So this means requiring/denying will go right if the given property even exists.
 
 ### Number ranges

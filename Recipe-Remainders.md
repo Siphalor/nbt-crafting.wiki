@@ -2,7 +2,7 @@ Recipe remainders are those things which are left in the crafting grid when craf
 
 A good example is the vanilla `minecraft:milk_bucket` in the cake recipe: The bucket stays in the grid.
 
-Just add a `remainder` property to your ingredient's item or tag objects.
+Just add a `remainder` property to your [[ingredient's|Recipe Ingredients]] item or tag objects.
 
 It works just like [[recipe results|Recipe Output]] which surely means that you can apply a nbt tag.
 

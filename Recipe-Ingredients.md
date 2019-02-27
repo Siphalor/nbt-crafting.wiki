@@ -10,6 +10,8 @@ All properties with their values referenced in `require` **must** be present wit
 
 All properties and values referenced in `deny` **must not** be present on the item.
 
+There's also a `remainder` property which is described [[here|Recipe Remainders]].
+
 Example:
 
 ```json

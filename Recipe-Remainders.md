@@ -4,7 +4,7 @@ A good example is the vanilla `minecraft:milk_bucket` in the cake recipe: The bu
 
 Just add a `remainder` property to your ingredient's item or tag objects.
 
-It works just like [[Recipe Output|recipe results]] which surely means that you can apply a nbt tag.
+It works just like [[recipe results|Recipe Output]] which surely means that you can apply a nbt tag.
 
 ***
 *Disclaimer:* You should only use remainders on single stack items. Otherwise there might be some strange behavior 🙂

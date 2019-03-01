@@ -3,7 +3,7 @@ Dollars are an upcoming technology which will allow you to use simple expression
 _This feature is experimental and can be seen in the current beta release. For now it does only work on [[Recipe Remainders]]._
 
 ## Usage
-In your [[recipe output's|Recipe Output]] and [[recipe remainder's]] data objects you may use dollar notation on every property which is not (recursively) contained in a list.
+In your [[recipe output's|Recipe Output]] and [[recipe remainder's|Recipe Remainders]] data objects you may use dollar notation on every property which is not (recursively) contained in a list.
 
 Dollars are noted as string values on your desired attributes:
 

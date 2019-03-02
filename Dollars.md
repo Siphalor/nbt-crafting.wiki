@@ -1,6 +1,6 @@
 Dollars are an upcoming technology which will allow you to use simple expressions when applying data.
 
-_This feature is experimental and can be seen in the current beta release. For now it does only work on [[Recipe Remainders]]._
+**Disclaimer:** For now this feature is only implemented on [[recipe remainders|Recipe Remainders]] yet.
 
 ## Usage
 In your [[recipe output's|Recipe Output]] and [[recipe remainder's|Recipe Remainders]] data objects you may use dollar notation on every property which is not (recursively) contained in a list.

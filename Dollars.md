@@ -31,6 +31,8 @@ Path notation is used to pull data from used items.
 
 Therefore one refers to the ingredient which matches the item. If the ingredient is referred to by using `iX` where `X` is the position of the ingredient in the recipe file starting at 0.
 
+_Exception: [[Brewing Recipes]] use `this` instead of the `iX`-notation._
+
 ### Example
 The following provides a way of slowly converting a wooden sword to sticks:
 

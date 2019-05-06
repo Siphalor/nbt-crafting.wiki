@@ -1,4 +1,4 @@
-Dollars are an upcoming technology which will allow you to use simple expressions when applying data.
+Dollars are a technology which allows you to use simple mathematical expressions when applying data.
 
 **Disclaimer:** For now this feature is only implemented on [[recipe remainders|Recipe Remainders]] yet.
 

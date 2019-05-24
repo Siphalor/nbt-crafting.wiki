@@ -31,6 +31,36 @@ Therefore one refers to the ingredient which matches the item. If the ingredient
 
 _Exception: [[Brewing Recipes]] use `this` instead of the `iX`-notation._
 
+### Nbt merging/inheriting
+You can also merge/copy nbt data from existing items.
+
+Therefore specify a string with the `$` key in the result's data object and use the desired path.
+These dollar keys will always target the nbt object that they are defined in.
+
+#### Example
+This will add a recipe to modify a diamond_sword with a diamond but keep the name and the damage of the original sword.
+
+```json
+{
+	"type": "crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "minecraft:diamond"
+		},
+		{
+			"item": "minecraft:diamond_sword"
+		}
+	],
+	"result": {
+		"item": "minecraft:diamond_sword",
+		"data": {
+			"$": "$ i0",
+			"some_custom_tag": true
+		}
+	}
+}
+```
+
 ### Example
 The following provides a way of slowly converting a wooden sword to sticks:
 

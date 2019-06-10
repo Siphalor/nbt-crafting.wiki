@@ -54,7 +54,7 @@ This will add a recipe to modify a diamond_sword with a diamond but keep the nam
 	"result": {
 		"item": "minecraft:diamond_sword",
 		"data": {
-			"$": "$ i0",
+			"$": "$ i1",
 			"some_custom_tag": true
 		}
 	}

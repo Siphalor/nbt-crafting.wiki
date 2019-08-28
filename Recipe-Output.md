@@ -15,7 +15,7 @@ Basically every recipe output has an additional `data` property:
 }
 ```
 
-The data attribute represents the items nbt tag in JSON.
+The data attribute represents the items nbt tag in JSON. Additionally [Dollars](Dollars) may be used for advanced recipes.
 
 It may look like this:
 

@@ -25,11 +25,12 @@ _**Operator precedence is not supported yet.**_
 You can refer to nbt data of items used in the recipe by using path notation.
 
 ### Path Notation
-Path notation is used to pull data from used items.
+Path notation is used to pull data from used items roughly equal to json path notation.
 
-Therefore one refers to the ingredient which matches the item. If the ingredient is referred to by using `iX` where `X` is the position of the ingredient in the recipe file starting at 0.
+The parent element is an identifier which item to use.
 
-_Exception: [[Brewing Recipes]] use `this` instead of the `iX`-notation._
+* Crafting recipes use the `iX` notation where `X` is a number beginning at `i0`. For shaped recipes the number refers to the crafting grid used in `pattern`. For shapeless recipes the number refers to the position of the ingredient in the `ingredients` list.
+* Other recipe types just use `this` to refer to the current ingredient. Referencing other ingredients is not possible for these recipes.
 
 ### Nbt merging/inheriting
 You can also merge/copy nbt data from existing items.

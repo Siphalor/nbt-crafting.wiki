@@ -1,6 +1,17 @@
+## About
 With this mod you can also add brewing recipes.
-Quick example:
 
+## The JSON
+The three lower slots which are usually bottles are defined with the `base` [[ingredient|Recipe Ingredients]].
+
+The top slot which provides the modifier or ingredient item is set through the `ingredient` [[ingredient|Recipe Ingredients]].
+
+The resulting potion/anything-that-you-want is defined through the `result` [[output|Recipe Output]].
+`result` is just the output stack.
+
+These three properties support [[Dollars]] with the base name `this` referencing the old stack.
+
+## Example
 ```json
 {
 	"type": "nbtcrafting:brewing",
@@ -22,8 +33,3 @@ Quick example:
 }
 ```
 Brew sticks into cobblestone to get some cool playerheads :P
-
-`base` and `ingredient` are ingredients and can be an array of entries with items, tags and data.
-`result` is just an output stack.
-
-These three objects support [[Dollars]] with the variable name `this` referencing the old stack in the path notation.

@@ -4,7 +4,7 @@ Nbt Crafting is a mod which finally introduces nbt-related recipes.
 
 For detailed information see [[Recipe Output]] and [[Recipe Ingredients]].
 
-You might also want to add [[Brewing Recipes]].
+You might also want to add [[Brewing Recipes]], [[Cauldron Recipes]] or [[Anvil Recipes]].
 
 This is a quick example:
 
